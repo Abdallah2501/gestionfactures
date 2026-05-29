@@ -1,0 +1,87 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "designation": "Ordinateur Portable",
+      "prix_unitaire": 5000,
+      "categorie_id": 1
+    },
+    {
+      "id": 2,
+      "designation": "Installation Logiciel",
+      "prix_unitaire": 500,
+      "categorie_id": 2
+    },
+    {
+      "id": 3,
+      "designation": "Formation React JS",
+      "prix_unitaire": 2000,
+      "categorie_id": 3
+    },
+    {
+      "id": 4,
+      "designation": "Écran Dell 24 pouces",
+      "prix_unitaire": 1850,
+      "categorie_id": 1
+    },
+    {
+      "id": 5,
+      "designation": "Clavier Mécanique RGB",
+      "prix_unitaire": 750,
+      "categorie_id": 1
+    },
+    {
+      "id": 6,
+      "designation": "Souris Logitech MX Master",
+      "prix_unitaire": 900,
+      "categorie_id": 1
+    },
+    {
+      "id": 7,
+      "designation": "Maintenance Système (Heure)",
+      "prix_unitaire": 400,
+      "categorie_id": 2
+    },
+    {
+      "id": 8,
+      "designation": "Audit Sécurité Informatique",
+      "prix_unitaire": 3500,
+      "categorie_id": 2
+    },
+    {
+      "id": 9,
+      "designation": "Formation Node.js Avancé",
+      "prix_unitaire": 2500,
+      "categorie_id": 3
+    },
+    {
+      "id": 10,
+      "designation": "Support Technique Annuel",
+      "prix_unitaire": 12000,
+      "categorie_id": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "nom": "Informatique",
+      "tva_taux": 20
+    },
+    {
+      "id": 2,
+      "nom": "Services",
+      "tva_taux": 10
+    },
+    {
+      "id": 3,
+      "nom": "Formation",
+      "tva_taux": 0
+    }
+  ],
+  "parametres": {
+    "nom_entreprise": "Ma Société",
+    "adresse": "123 Rue de la Technologie",
+    "logo_url": "https://mon-logo.com/logo.png",
+    "devise": "MAD"
+  }
+}
